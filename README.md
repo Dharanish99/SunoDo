@@ -1,5 +1,7 @@
 # SunoDo — Listen once. Act instantly.
 
+[**Placement and demo guide**](docs/PLACEMENT_GUIDE.md)
+
 **Built for iQOO Hackathon 2026 — Hyderabad City Battle (26–27 Sept 2026), Productivity track.**
 
 WhatsApp voice notes in India are long, rambling, and unskimmable — the information in them (a task, a date, a decision) is buried in filler with no way to extract it without listening start to finish. SunoDo turns a shared voice note into a one-line summary and a stack of tappable cards — *Add to calendar*, *Reply*, *Copy* — entirely on the phone, no cloud call in the extraction path. Full problem statement and system design: [`docs/blueprint.md`](docs/blueprint.md).
